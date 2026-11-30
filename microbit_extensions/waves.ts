@@ -1,4 +1,4 @@
-// This extension is part of FKmicrotools: https://github.com/fkpcomposer/FKPC_jankytools/
+// This extension is part of FKPC_jankyUtils: https://github.com/fkpcomposer/FKPC_jankyUtils
 
 let labelArray = [
     "HH",
