@@ -1,5 +1,5 @@
 // This extension is part of FKPC_jankyUtils: https://github.com/fkpcomposer/FKPC_jankyUtils
-// You absik=lutely must read the wiki page for this extension in order to use it!! https://github.com/fkpcomposer/FKPC_jankyUtils/wiki/Waves
+// You absolutely MUST read the wiki page for this extension in order to use it!! https://github.com/fkpcomposer/FKPC_jankyUtils/wiki/Waves
 
 let labelArray = [
     "HH",
