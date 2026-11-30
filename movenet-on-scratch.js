@@ -201,7 +201,11 @@
 			
 			if (args.menuA == "2"){return confidenceHere}
 			if (confidenceHere < FKPCmovenetMinimumConfidence){return "Confidence lower than minimum";}
-			return arrayOutput[0][0][args.menuB][args.menuA];
+			if (args.menuA == "1"){
+				return ((arrayOutput[0][0][args.menuB][1] - 0.5) * -480);
+			} else {
+				return (((0 - arrayOutput[0][0][args.menuB][0]) + 0.5) * 360);
+			}
 		}
 		
 		async movenet_takePic(){
