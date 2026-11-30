@@ -1,6 +1,6 @@
 # FKmicrotools
-Janky extensions for the micro:bit I made for fun :3
+Janky utilities I make for fun :3
 
-## Extensions
+## micro:bit extensions
 - [Filters](https://github.com/fkpcomposer/FKmicrotools/blob/main/extensions/filters.ts): Apply visual effects to whatever is on screen
 - [Waves](https://github.com/fkpcomposer/FKmicrotools/blob/main/extensions/waves.ts): Easily write and play music on the micro:bit
