@@ -22,7 +22,7 @@
 	let movenet = undefined;
 	let movenetCycle = false;
 	async function loadMoveNet(){
-		const modelMovenet = "https://tfhub.dev/google/tfjs-model/movenet/singlepose/thunder/4";
+		const modelMovenet = "https://tfhub.dev/google/tfjs-model/movenet/singlepose/lightning/4";
 		movenet = await tf.loadGraphModel(modelMovenet, {fromTFHub: true});
 	}
 	
@@ -41,7 +41,7 @@
 		
 		// Get image and pad it
 		const imageTensor = tf.browser.fromPixels(inputImg);
-		const resizedTensor = tf.image.resizeBilinear(imageTensor, [256, 256], true).toInt();
+		const resizedTensor = tf.image.resizeBilinear(imageTensor, [192, 192], true).toInt();
     
 		const tensorOutput = movenet.predict(tf.expandDims(resizedTensor));
 		arrayOutput = await tensorOutput.array();
