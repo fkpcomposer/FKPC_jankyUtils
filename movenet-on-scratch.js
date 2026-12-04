@@ -86,6 +86,21 @@
 						}
 					},
 					{
+						opcode:"movenetLimb_rawPos",
+						blockType:Scratch.BlockType.REPORTER,
+						text:"get raw [menuA] of [menuB]",
+						arguments:{
+							menuA:{
+								type:Scratch.ArgumentType.STRING,
+								menu:"dropdown_limbData"
+							},
+							menuB:{
+								type:Scratch.ArgumentType.STRING,
+								menu:"dropdown_limbList"
+							}
+						}
+					},
+					{
 						opcode:"minimumConfidence",
 						blockType:Scratch.BlockType.COMMAND,
 						text:"set minimum confidence to [numA]",
@@ -205,6 +220,22 @@
 				return ((arrayOutput[0][0][args.menuB][1] - 0.5) * -480);
 			} else {
 				return (((0 - arrayOutput[0][0][args.menuB][0]) + 0.5) * 360);
+			}
+		}
+		
+		movenetLimb_rawPos(args){
+			if (arrayOutput == undefined){
+				return;
+			}
+			
+			let confidenceHere = arrayOutput[0][0][args.menuB][2];
+			
+			if (args.menuA == "2"){return confidenceHere}
+			if (confidenceHere < FKPCmovenetMinimumConfidence){return "Confidence lower than minimum";}
+			if (args.menuA == "1"){
+				return 1 - arrayOutput[0][0][args.menuB][1];
+			} else {
+				return 1 - arrayOutput[0][0][args.menuB][0];
 			}
 		}
 		
